@@ -1,0 +1,13 @@
+flask
+flask_cors
+flask_sqlalchemy
+transformers
+torch
+torchaudio
+soundfile
+moviepy
+opencv-python
+yt-dlp
+requests
+beautifulsoup4
+sentencepiece
